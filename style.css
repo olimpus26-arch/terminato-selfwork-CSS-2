@@ -1,0 +1,46 @@
+/* font dei testi */
+*{
+    font-family: quicksand;
+    color:rgb(191, 224, 4)
+}
+/* font del titolo */
+h1{
+    font-family: orbitron;
+    color:darkblue
+}
+/* sezione nav */
+nav{
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+
+
+}
+/* sezione aside */
+aside{
+    background-color: yellow;
+    width: 60%;
+    display: flex;
+    justify-content: center;
+
+}
+/* colore descrizione */
+.descrizione{
+    color: black;
+}
+/* colore button */
+button{
+    background-color: black;
+}
+/* backgroung color*/
+header{
+    background-color: rgb(39, 38, 38);
+}
+/* background immagine */
+main{
+    background-image: -webkit-linear-gradient(rgb(53, 53, 50), rgb(30, 11, 138));
+}
+/* cambio colore hover */
+a:hover {
+color: blueviolet;
+}
